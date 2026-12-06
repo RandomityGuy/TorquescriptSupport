@@ -15,17 +15,17 @@
     "main": "./out/index.js",
     "module": "./out/index.js",
     "exports": {
-      ".": {
-        "types": "./out/index.d.ts",
-        "default": "./out/index.js"
-      }
+        ".": {
+            "types": "./out/index.d.ts",
+            "default": "./out/index.js"
+        }
     },
     "typesVersions": {
-      "*": {
-        ".": [
-          "out/index"
-        ]
-      }
+        "*": {
+            ".": [
+                "out/index"
+            ]
+        }
     },
     "scripts": {
         "clean": "shx rm -fr *.tsbuildinfo out",
@@ -34,14 +34,14 @@
         "langium:generate": "langium generate",
         "langium:watch": "langium generate --watch"
     },
-    "dependencies": {
-        "langium": "~4.1.0"
-    },
     "devDependencies": {
         "langium-cli": "~4.1.0"
     },
     "volta": {
         "node": "20.19.2",
         "npm": "10.8.2"
+    },
+    "dependencies": {
+        "langium": "^4.4.2"
     }
 }
